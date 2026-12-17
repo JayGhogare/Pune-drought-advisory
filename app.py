@@ -10,10 +10,32 @@ st.set_page_config(page_title="Pune Krishi Drought Portal", page_icon="🌾", la
 
 @st.cache_resource
 def load_assets():
-    m = joblib.load("drought_model_2026.joblib")
-    d = pd.read_csv("Pune_Taluka_Labeled_Drought_2001_2026.csv")
+    from sklearn.ensemble import RandomForestClassifier
+    base_dir = os.path.dirname(os.path.abspath(__file__))
+    csv_path = os.path.join(base_dir, "Pune_Taluka_Labeled_Drought_2001_2026.csv")
+    joblib_path = os.path.join(base_dir, "drought_model_2026.joblib")
+
+    d = pd.read_csv(csv_path)
     d["year"] = d["year"].astype(int)
-    return m, d.sort_values(["SUB_DIST", "year"]).reset_index(drop=True)
+    d = d.sort_values(["SUB_DIST", "year"]).reset_index(drop=True)
+
+    class_features = [
+        "annual_rainfall_mm", "monsoon_rainfall_mm", "rainfall_percent_anomaly",
+        "rainfall_zscore", "mean_ndvi", "ndvi_zscore", "soil_moisture_top28cm", "soil_zscore"
+    ]
+
+    try:
+        m = joblib.load(joblib_path)
+    except Exception:
+        clf_auto = RandomForestClassifier(n_estimators=200, random_state=42)
+        clf_auto.fit(d[class_features], d["drought_level"])
+        m = {
+            "classifier": clf_auto,
+            "class_features": class_features,
+            "talukas": sorted(d["SUB_DIST"].unique().tolist())
+        }
+    return m, d
+
 
 def get_images():
     img_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "images")
