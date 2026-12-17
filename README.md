@@ -58,4 +58,22 @@ Use code with caution.
 
 Seasonal projections (2027–2030) represent scenario-based agro-climatic modeling for research and planning purposes. Farmers and local officials should consult live bulletins from the India Meteorological Department (IMD) and the Maharashtra Agriculture Department for operational sowing decisions.\
 
+👨‍💻 Author
 
+-Jay Ghogare
+
+🚀 Learning Python Today | Building AI Tomorrow 🤖
+
+💡 Passionate about Programming, AI/ML, and Technology.
+
+🌱 Continuously learning, building projects, and improving my coding skills every day.
+
+🎯 Goal: To become an AI/ML Engineer and create innovative solutions through technology.
+
+⭐ If you found this project helpful, consider giving it a star!
+
+🤝 Suggestions and feedback are always welcome.
+
+📌 Check out my other repositories for more Python projects.
+
+🚀 More exciting projects coming soon!
