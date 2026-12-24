@@ -1,0 +1,73 @@
+TALUKAS_LOCAL = {
+    "AMBEGAON": {"mr": "आंबेगाव (Ambegaon)", "hi": "आंबेगांव (Ambegaon)", "en": "AMBEGAON"},
+    "BARAMATI": {"mr": "बारामती (Baramati)", "hi": "बारामती (Baramati)", "en": "BARAMATI"},
+    "BHOR": {"mr": "भोर (Bhor)", "hi": "भोर (Bhor)", "en": "BHOR"},
+    "DAUND": {"mr": "दौंड (Daund)", "hi": "दौंड (Daund)", "en": "DAUND"},
+    "HAVELI": {"mr": "हवेली (Haveli)", "hi": "हवेली (Haveli)", "en": "HAVELI"},
+    "INDAPUR": {"mr": "इंदापूर (Indapur)", "hi": "इंदापुर (Indapur)", "en": "INDAPUR"},
+    "JUNNAR": {"mr": "जुन्नर (Junnar)", "hi": "जुन्नर (Junnar)", "en": "JUNNAR"},
+    "KHED": {"mr": "खेड (Khed)", "hi": "खेड (Khed)", "en": "KHED"},
+    "MAWAL": {"mr": "मावळ (Mawal)", "hi": "मावल (Mawal)", "en": "MAWAL"},
+    "MULSHI": {"mr": "मुळशी (Mulshi)", "hi": "मुलशी (Mulshi)", "en": "MULSHI"},
+    "PUNE CITY": {"mr": "पुणे शहर (Pune City)", "hi": "पुणे शहर (Pune City)", "en": "PUNE CITY"},
+    "PURANDHAR": {"mr": "पुरंदर (Purandhar)", "hi": "पुरंदर (Purandhar)", "en": "PURANDHAR"},
+    "SHIRUR": {"mr": "शिरूर (Shirur)", "hi": "शिरूर (Shirur)", "en": "SHIRUR"},
+    "VELHE": {"mr": "वेल्हे (Velhe)", "hi": "वेल्हे (Velhe)", "en": "VELHE"}
+}
+
+UI = {
+    "mr": {
+        "title": "🌾 पुणे जिल्हा कृषी दुष्काळ सल्लागार पोर्टल",
+        "sub": "आपल्या तालुक्यातील पावसाचा अंदाज आणि पीक नियोजनासाठी सोपे मार्गदर्शन (२००१ – २०३०)",
+        "tal": "📍 १. तुमचा तालुका निवडा:", "yr": "📅 २. वर्ष निवडा:", "sc": "🌦️ ३. हवामान अंदाज (२०२७–२०३०):",
+        "ssp2": "मध्यम हवामान बदल अंदाज", "ssp5": "तीव्र दुष्काळ / कमी पावसाचा अंदाज", "hist": "सरासरी हवामान चक्र",
+        "btn": "🔍 दुष्काळ स्थिती पहा", "src_h": "ऐतिहासिक उपग्रह व पावसाच्या नोंदी", "src_f": "उपग्रह व कृषी हवामान अंदाज",
+        "h_t": "### 🔴 तीव्र दुष्काळ (ट्रिगर-१ / अतिसतर्कता)",
+        "h_d": "**{yr}** मध्ये **{tal}** तालुक्यात पाऊस सरासरीपेक्षा **{pct:.0f}% कमी** (**{rain:.0f} मिमी**) आहे.",
+        "h_a": ["पीक निवड: ऊस टाळा; बाजरी, ज्वारी, तूर, मटकी घ्या.", "पाणी बचत: ठिबक सिंचन व आच्छादन (Mulching) करा.", "चारा साठा: शेततळे पाणी जपून वापरा व चारा साठवा."],
+        "m_t": "### 🟠 मध्यम दुष्काळ / ओलावा घट (ट्रिगर-२ / सावधानता)",
+        "m_d": "**{yr}** मध्ये **{tal}** तालुक्यात पाऊस सरासरीपेक्षा **{pct:.0f}% कमी** (**{rain:.0f} मिमी**) आहे.",
+        "m_d_wet": "**{yr}** मध्ये **{tal}** तालुक्यात पाऊस सरासरीपेक्षा **{pct:.0f}% जास्त** (**{rain:.0f} मिमी**) असला तरी जमिनीतील ओलावा किंचित कमी आहे.",
+        "m_a": ["पीक नियोजन: सोयाबीन, मूग, भुईमूग व आंतरपीक घ्या.", "संरक्षित सिंचन: फुलोरा व दाणे भरताना पाणी द्या.", "ओलावा टिकवा: आडवी मशागत व सेंद्रिय आच्छादन करा."],
+        "l_t": "### 🟢 सामान्य हंगाम (दुष्काळाचा धोका कमी)",
+        "l_d": "**{yr}** मध्ये **{tal}** तालुक्यात समाधानकारक पाऊस (**{rain:.0f} मिमी**, सरासरीपेक्षा **{pct:+.0f}%**) आहे.",
+        "l_a": ["नियमित पेरणी: खरीप व रब्बी पिके वेळेवर पेरा.", "जलसंधारण: शेततळे व विहिरींमध्ये पाणी मुरवा.", "पीक संरक्षण: नियमित खत व कीड व्यवस्थापन करा."],
+        "mr": "मान्सून पाऊस", "ma": "सरासरी पाऊस", "u": "मिमी", "vn": "सरासरीपेक्षा"
+    },
+    "hi": {
+        "title": "🌾 पुणे जिला कृषि सूखा सलाहकार पोर्टल",
+        "sub": "आपके तालुका में बारिश के अनुमान और फसल योजना के लिए सरल मार्गदर्शन (२००१ – २०३०)",
+        "tal": "📍 १. अपना तालुका चुनें:", "yr": "📅 २. वर्ष चुनें:", "sc": "🌦️ ३. मौसम अनुमान (२०२७–२०३०):",
+        "ssp2": "मध्यम जलवायु परिवर्तन अनुमान", "ssp5": "तीव्र सूखा / कम बारिश का अनुमान", "hist": "औसत मानसून चक्र",
+        "btn": "🔍 सूखे की स्थिति देखें", "src_h": "ऐतिहासिक उपग्रह व वर्षा रिकॉर्ड", "src_f": "उपग्रह व कृषि मौसम पूर्वानुमान",
+        "h_t": "### 🔴 तीव्र सूखा (ट्रिगर-१ / अतिसतर्कता)",
+        "h_d": "**{yr}** में **{tal}** तालुका में बारिश सामान्य से **{pct:.0f}% कम** (**{rain:.0f} मिमी**) है।",
+        "h_a": ["फसल चयन: गन्ना टालें; बाजरा, ज्वार, तूर, मटकी लगाएं।", "जल बचत: ड्रिप सिंचाई और मल्चिंग का उपयोग करें।", "चारा भंडारण: तालाब का पानी बचाएं और चारा सुरक्षित रखें।"],
+        "m_t": "### 🟠 मध्यम सूखा / नमी में कमी (ट्रिगर-२ / सावधानी)",
+        "m_d": "**{yr}** में **{tal}** तालुका में बारिश सामान्य से **{pct:.0f}% कम** (**{rain:.0f} मिमी**) है।",
+        "m_d_wet": "**{yr}** में **{tal}** तालुका में कुल बारिश सामान्य से **{pct:.0f}% अधिक** (**{rain:.0f} मिमी**) होने पर भी मिट्टी की नमी थोड़ी कम है।",
+        "m_a": ["फसल योजना: सोयाबीन, मूंग, मूंगफली और अंतरफसल अपनाएं।", "संरक्षित सिंचाई: फूल और दाने भरते समय सिंचाई दें।", "नमी संरक्षण: आड़ी जुताई और जैविक मल्चिंग करें।"],
+        "l_t": "### 🟢 सामान्य मौसम (सूखे का खतरा कम)",
+        "l_d": "**{yr}** में **{tal}** तालुका में संतोषजनक बारिश (**{rain:.0f} मिमी**, सामान्य से **{pct:+.0f}%**) है।",
+        "l_a": ["नियमित बुवाई: खरीफ और रबी फसलें समय पर बोएं।", "जल संचयन: खेत के तालाबों और कुओं में पानी जमा करें।", "फसल देखभाल: संतुलित खाद और कीट नियंत्रण करें।"],
+        "mr": "मानसून वर्षा", "ma": "सामान्य औसत वर्षा", "u": "मिमी", "vn": "सामान्य से"
+    },
+    "en": {
+        "title": "🌾 Pune District Krishi Drought Advisory Portal",
+        "sub": "Seasonal rainfall intelligence and actionable crop planning for farmers (2001 – 2030)",
+        "tal": "📍 1. Select Your Taluka:", "yr": "📅 2. Select Year:", "sc": "🌦️ 3. Climate Outlook (2027–2030):",
+        "ssp2": "IPCC SSP2-4.5 (Moderate Warming)", "ssp5": "IPCC SSP5-8.5 / El Nino (Severe Stress)", "hist": "Historical Baseline Cycle",
+        "btn": "🔍 Check Drought Status & Advice", "src_h": "Historical Satellite & Rainfall Record", "src_f": "Satellite & AI Climate Forecast",
+        "h_t": "### 🔴 HIGH DROUGHT RISK (TRIGGER-1 SEVERE)",
+        "h_d": "In **{yr}**, **{tal}** faces severe deficit (**{rain:.0f} mm**, **{pct:.0f}% below normal**).",
+        "h_a": ["Crop Choice: Avoid sugarcane; plant Bajra, Jowar, Tur, or Matki.", "Save Water: Use drip/sprinkler irrigation and organic mulching.", "Fodder Care: Conserve farm pond water and store fodder early."],
+        "m_t": "### 🟠 MODERATE DROUGHT / MOISTURE WATCH (TRIGGER-2)",
+        "m_d": "In **{yr}**, **{tal}** faces moderate rainfall deficit (**{rain:.0f} mm**, **{pct:.0f}% below normal**).",
+        "m_d_wet": "In **{yr}**, **{tal}** received **{pct:.0f}% above-normal** rainfall (**{rain:.0f} mm**), though topsoil moisture is slightly lower.",
+        "m_a": ["Crop Plan: Choose short-duration Soybean, Moong, or Groundnut.", "Irrigation: Give protective watering at flowering & grain filling.", "Soil Care: Use contour bunding and mulch to retain moisture."],
+        "l_t": "### 🟢 LOW DROUGHT RISK (NORMAL SEASON)",
+        "l_d": "In **{yr}**, **{tal}** has healthy monsoon rainfall (**{rain:.0f} mm**, **{pct:+.0f}% vs normal**).",
+        "l_a": ["Regular Sowing: Proceed with normal Kharif and Rabi schedules.", "Water Harvest: Fill farm ponds and recharge borewells.", "Crop Care: Follow standard fertilizer and pest management."],
+        "mr": "Monsoon Rainfall", "ma": "Normal Taluka Average", "u": "mm", "vn": "vs Normal"
+    }
+}
